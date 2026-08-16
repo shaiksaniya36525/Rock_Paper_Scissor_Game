@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+body {
+    background-color: #fff0f6;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Heading */
+
+h1 {
+    color: rgb(174, 119, 241);
+    background-color: #e0ffcd;
+    line-height: 5rem;
+    height: 5rem;
+    margin-bottom: 20px;
+}
+
+
+/* Choices */
+
+.choices {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+
+.choice {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+
+.choice:hover {
+    opacity: 0.7;
+    cursor: pointer;
+    transform: scale(1.08);
+}
+
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* Score */
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    font-size: 1.5rem;
+    margin-top: 5rem;
+    margin-bottom: 4rem;
+}
+
+
+#user,
+#comp {
+    font-size: 4rem;
+    color: rgb(174, 119, 241);
+    font-weight: bold;
+}
+
+
+/* Message */
+
+.message {
+    margin-bottom: 30px;
+}
+
+
+#msg {
+    font-size: 2rem;
+    background-color: #e0ffcd;
+    color: rgb(174, 119, 241);
+    display: inline-block;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    font-weight: bold;
+}
+
+
+/* Winning message */
+
+#msg.win {
+    background-color: #c8f7c5;
+    color: green;
+}
+
+
+/* Losing message */
+
+#msg.lose {
+    background-color: #ffd6d6;
+    color: red;
+}
+
+
+/* Draw message */
+
+#msg.draw {
+    background-color: #fff0b3;
+    color: #d18b00;
+}
+
+
+/* Play Again */
+
+#playAgain {
+    border: none;
+    background-color: rgb(174, 119, 241);
+    color: white;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+#playAgain:hover {
+    background-color: rgb(145, 85, 220);
+    transform: scale(1.05);
+}
